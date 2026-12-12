@@ -18,6 +18,8 @@
 Find more of my tools and research here:  
 [CICADA8-Research Organization](https://github.com/CICADA8-Research)
 
+[Twitter Monitor bot](https://t.me/xinfosec) <- Get Last Updates in the X infosec world in Telegram!
+
 ## ⚠️ Important Notice
 
 **ALL TOOLS AND OUR RESEARCH ARE POSTED FOR EDUCATIONAL PURPOSES ONLY. WE DO NOT APPROVE THEIR USE WITHOUT AUTHORIZATION TO CONDUCT PENTESTS.**
